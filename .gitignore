@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.env
+*.key
+*.pem
+service.log
+docker_service.log
